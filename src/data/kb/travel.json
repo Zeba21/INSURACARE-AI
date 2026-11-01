@@ -1,0 +1,122 @@
+[
+  {
+    "id": "TRV-001",
+    "insuranceType": "travel",
+    "policyName": "InsuraGlobe International Travel Protect",
+    "policyVersion": "v2024.1",
+    "section": "Section 1: Medical Cover Overseas",
+    "clauseNumber": "1.1",
+    "pageNumber": 6,
+    "title": "Emergency Medical Expenses Abroad",
+    "content": "The company shall pay or reimburse reasonable and customary medical expenses incurred outside the Republic of India if the Insured Person contracts an unexpected acute illness or sustains accidental bodily injury during the period of international travel. Covered expenses include emergency room services, hospital room charges, physician fees, emergency diagnostic imaging, and medically supervised emergency medical evacuation to the nearest medical center or repatriation to India.",
+    "keywords": ["medical abroad", "overseas illness", "hospitalisation foreign", "doctor abroad", "emergency medical evacuation", "repatriation", "foreign hospital bills"]
+  },
+  {
+    "id": "TRV-002",
+    "insuranceType": "travel",
+    "policyName": "InsuraGlobe International Travel Protect",
+    "policyVersion": "v2024.1",
+    "section": "Section 2: Travel Inconvenience",
+    "clauseNumber": "2.1",
+    "pageNumber": 9,
+    "title": "Trip Cancellation and Curtailment",
+    "content": "The company will reimburse non-refundable, non-recoverable prepaid flight tickets, hotel reservations, and visa application fees if the insured must cancel or cut short the trip due to unforeseen death, life-threatening hospitalisation of the insured person or immediate family member, or compulsory quarantine imposed by government authorities prior to departure.",
+    "keywords": ["trip cancellation", "curtailment", "flight refund", "cancelled trip", "non refundable ticket", "hotel booking cancellation"]
+  },
+  {
+    "id": "TRV-003",
+    "insuranceType": "travel",
+    "policyName": "InsuraGlobe International Travel Protect",
+    "policyVersion": "v2024.1",
+    "section": "Section 2: Travel Inconvenience",
+    "clauseNumber": "2.2",
+    "pageNumber": 11,
+    "title": "Trip and Flight Delay Allowance",
+    "content": "If the scheduled commercial common carrier (flight) is delayed by more than 6 consecutive hours beyond the scheduled departure time due to adverse weather, airline strike, or sudden technical mechanical failure of the aircraft, the company will indemnify up to ₹10,000 for verified purchases of meals, refreshments, and essential personal toiletries.",
+    "keywords": ["trip delay", "flight delay", "airline delay", "6 hours delay", "meal bills", "airport wait compensation"]
+  },
+  {
+    "id": "TRV-004",
+    "insuranceType": "travel",
+    "policyName": "InsuraGlobe International Travel Protect",
+    "policyVersion": "v2024.1",
+    "section": "Section 3: Baggage and Belongings",
+    "clauseNumber": "3.1",
+    "pageNumber": 13,
+    "title": "Total Loss of Checked-in Baggage",
+    "content": "The company will pay up to the Sum Insured specified in the policy schedule for the permanent total loss of checked-in baggage held in the custody of an international airline or commercial carrier. The claim is payable following airline issuance of an official Property Irregularity Report (PIR) confirming the luggage is irretrievable.",
+    "keywords": ["lost baggage", "luggage lost", "checked in baggage", "pir", "property irregularity report", "airline lost suitcase"]
+  },
+  {
+    "id": "TRV-005",
+    "insuranceType": "travel",
+    "policyName": "InsuraGlobe International Travel Protect",
+    "policyVersion": "v2024.1",
+    "section": "Section 3: Baggage and Belongings",
+    "clauseNumber": "3.2",
+    "pageNumber": 14,
+    "title": "Baggage Delay Compensation",
+    "content": "In the event of checked-in baggage being delayed beyond 12 hours from the arrival of the flight at the foreign destination, the company will reimburse expenses incurred for emergency purchase of essential clothing, toiletries, and medication up to $300 (or equivalent INR).",
+    "keywords": ["baggage delay", "delayed luggage", "12 hours luggage delay", "emergency clothes", "toiletries reimbursement"]
+  },
+  {
+    "id": "TRV-006",
+    "insuranceType": "travel",
+    "policyName": "InsuraGlobe International Travel Protect",
+    "policyVersion": "v2024.1",
+    "section": "Section 4: Travel Documents",
+    "clauseNumber": "4.1",
+    "pageNumber": 17,
+    "title": "Loss of International Passport",
+    "content": "In the event of accidental loss or theft of the insured person's passport while traveling outside India, the policy covers reasonable costs incurred for obtaining an emergency travel certificate or duplicate replacement passport from the Indian Embassy or Consulate, along with necessary transit accommodation up to $500.",
+    "keywords": ["passport loss", "stolen passport", "lost passport", "emergency certificate", "indian embassy fees", "travel documents"]
+  },
+  {
+    "id": "TRV-007",
+    "insuranceType": "travel",
+    "policyName": "InsuraGlobe International Travel Protect",
+    "policyVersion": "v2024.1",
+    "section": "Section 5: Transit Disruptions",
+    "clauseNumber": "5.1",
+    "pageNumber": 20,
+    "title": "Missed Flight Connection",
+    "content": "If the insured misses a connecting scheduled flight at an intermediate transit airport due to delayed arrival of the inbound flight, and no alternative onward transport is provided free of charge by the airline within 4 hours, the company will reimburse additional accommodation and ticket rebooking charges up to ₹25,000.",
+    "keywords": ["missed connection", "transit delay", "connecting flight", "layover missed", "ticket rebooking"]
+  },
+  {
+    "id": "TRV-008",
+    "insuranceType": "travel",
+    "policyName": "InsuraGlobe International Travel Protect",
+    "policyVersion": "v2024.1",
+    "section": "Section 6: Emergency Assistance",
+    "clauseNumber": "6.1",
+    "pageNumber": 22,
+    "title": "24x7 Global Assistance Helpline",
+    "content": "Policyholders have worldwide 24/7 access to our multilingual international assistance partner for cashless hospital admission guarantees overseas, medical second opinions, legal assistance referrals, and translation services during emergencies in over 180 countries.",
+    "keywords": ["emergency assistance", "global helpline", "overseas hotline", "cashless hospital abroad", "medical referral", "24/7 support"]
+  },
+  {
+    "id": "TRV-009",
+    "insuranceType": "travel",
+    "policyName": "InsuraGlobe International Travel Protect",
+    "policyVersion": "v2024.1",
+    "section": "Section 7: Exclusions",
+    "clauseNumber": "7.1",
+    "pageNumber": 25,
+    "title": "Travel Policy Exclusions",
+    "content": "The policy shall not pay for: claims arising from pre-existing health conditions unless life-saving emergency relief is required, travel undertaken contrary to the advice of a qualified physician or for the purpose of medical treatment abroad, participation in winter sports or mountaineering with ropes, losses occurring in countries under active UN or MEA travel sanctions, and losses of cash or currency notes.",
+    "keywords": ["travel exclusions", "pre-existing abroad", "medical tourism", "adventure sports", "sanctioned countries", "cash lost", "not covered travel"]
+  },
+  {
+    "id": "TRV-010",
+    "insuranceType": "travel",
+    "policyName": "InsuraGlobe International Travel Protect",
+    "policyVersion": "v2024.1",
+    "section": "Section 8: Claims and Proofs",
+    "clauseNumber": "8.1",
+    "pageNumber": 28,
+    "title": "Travel Claim Document Submission",
+    "content": "To submit an overseas travel claim: 1) Completed Travel Claim Form; 2) Passport copy showing immigration departure and arrival stamps; 3) Original boarding passes and ticket copies; 4) Airline Property Irregularity Report (PIR) for baggage claims; 5) Medical reports and itemized pharmacy invoices for medical treatment; 6) Police report within 24 hours for theft or passport loss.",
+    "keywords": ["travel claim documents", "boarding pass", "immigration stamp", "pir report", "travel invoices", "overseas claim procedure"]
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "MTR-001",
+    "insuranceType": "motor",
+    "policyName": "InsuraDrive Comprehensive Motor Policy",
+    "policyVersion": "v2024.1",
+    "section": "Section 1: Loss or Damage to Vehicle",
+    "clauseNumber": "1.1",
+    "pageNumber": 8,
+    "title": "Own Damage (OD) Coverage",
+    "content": "The company will indemnify the insured against loss or damage to the vehicle insured and/or its accessories whilst thereon: by accidental external means, fire, explosion, self-ignition or lightning, burglary, housebreaking or theft, riot and strike, earthquake, flood, cyclone, and transit by road, rail, inland waterway, lift, elevator or air.",
+    "keywords": ["own damage", "od cover", "accident", "fire", "theft", "flood", "natural disaster", "dents", "scratches", "body repair"]
+  },
+  {
+    "id": "MTR-002",
+    "insuranceType": "motor",
+    "policyName": "InsuraDrive Comprehensive Motor Policy",
+    "policyVersion": "v2024.1",
+    "section": "Section 2: Liability to Third Parties",
+    "clauseNumber": "2.1",
+    "pageNumber": 12,
+    "title": "Third-Party Legal Liability",
+    "content": "In terms of Section 146 of the Motor Vehicles Act, the company will indemnify the insured in the event of an accident caused by or arising out of the use of the vehicle against all sums which the insured shall become legally liable to pay in respect of: death of or bodily injury to any person, and damage to property of third parties up to the statutory limit of ₹7,50,000.",
+    "keywords": ["third party", "tp liability", "injury", "death", "third party property damage", "tppd", "motor vehicle act", "legal liability"]
+  },
+  {
+    "id": "MTR-003",
+    "insuranceType": "motor",
+    "policyName": "InsuraDrive Comprehensive Motor Policy",
+    "policyVersion": "v2024.1",
+    "section": "Schedule of Insured Declared Value",
+    "clauseNumber": "3.1",
+    "pageNumber": 6,
+    "title": "Insured Declared Value (IDV) Calculation",
+    "content": "The Insured's Declared Value (IDV) of the vehicle will be treated as the 'Sum Insured' for the purpose of this policy. It is fixed on the basis of the manufacturer's listed selling price of the brand and model as the vehicle insured at the commencement of insurance/renewal and adjusted for depreciation based on age (e.g., up to 6 months: 5%, up to 1 year: 15%, up to 2 years: 20%, up to 3 years: 30%, up to 4 years: 40%, up to 5 years: 50%).",
+    "keywords": ["idv", "insured declared value", "sum insured", "car value", "bike value", "depreciation table", "total loss payout"]
+  },
+  {
+    "id": "MTR-004",
+    "insuranceType": "motor",
+    "policyName": "InsuraDrive Comprehensive Motor Policy",
+    "policyVersion": "v2024.1",
+    "section": "Add-On Endorsement ZD-04",
+    "clauseNumber": "ZD.1",
+    "pageNumber": 24,
+    "title": "Zero Depreciation (Bumper to Bumper) Add-On",
+    "content": "Under this add-on cover, the company agrees not to deduct any depreciation on replaced parts (plastic, rubber, nylon, glass, and metal parts) during an admissible own-damage claim. This cover is applicable up to two claims during a single policy year, provided the repairs are carried out at an authorized network garage.",
+    "keywords": ["zero depreciation", "bumper to bumper", "zero dep", "nil depreciation", "plastic parts", "rubber parts", "metal depreciation"]
+  },
+  {
+    "id": "MTR-005",
+    "insuranceType": "motor",
+    "policyName": "InsuraDrive Comprehensive Motor Policy",
+    "policyVersion": "v2024.1",
+    "section": "General Regulations: Discounts",
+    "clauseNumber": "GR.27",
+    "pageNumber": 16,
+    "title": "No Claim Bonus (NCB) Entitlement and Transfer",
+    "content": "A No Claim Bonus is permissible on renewal of the Own Damage section of the policy if no claim was made during the expiring policy year. The discount grid ranges from 20% for 1 claim-free year up to 50% for 5 consecutive claim-free years. The NCB belongs to the insured individual and can be transferred to a new vehicle purchased by the insured upon providing the previous policy NCB certificate.",
+    "keywords": ["no claim bonus", "ncb", "discount", "claim free year", "ncb transfer", "50 percent discount", "ncb retention"]
+  },
+  {
+    "id": "MTR-006",
+    "insuranceType": "motor",
+    "policyName": "InsuraDrive Comprehensive Motor Policy",
+    "policyVersion": "v2024.1",
+    "section": "Section 4: Claim Settlement and Garages",
+    "clauseNumber": "4.2",
+    "pageNumber": 19,
+    "title": "Cashless Garage Network Facility",
+    "content": "Cashless repair facility is available at our authorized network garages across India. A digital surveyor will inspect the vehicle physically or via mobile AI video assessment within 4 hours of intimation. The repair invoice minus applicable compulsory deductibles and depreciation (if not covered under Zero Dep) will be settled directly with the network garage.",
+    "keywords": ["cashless garage", "network workshop", "surveyor", "ai survey", "video inspection", "garage repair", "compulsory deductible"]
+  },
+  {
+    "id": "MTR-007",
+    "insuranceType": "motor",
+    "policyName": "InsuraDrive Comprehensive Motor Policy",
+    "policyVersion": "v2024.1",
+    "section": "Section 5: Special Theft Claims",
+    "clauseNumber": "5.1",
+    "pageNumber": 21,
+    "title": "Vehicle Theft Claim Procedure",
+    "content": "In case of theft of the insured vehicle, the insured must immediately file a First Information Report (FIR) with the local police station and notify the company within 24 hours. The insured must submit both original ignition keys, registration certificate (RC), police non-traceable report (final report under Section 173 CrPC), and signed RTO transfer forms (Form 29, 30, and subrogation letter) before the total loss claim amount equal to the IDV is disbursed.",
+    "keywords": ["theft", "stolen vehicle", "fir", "police complaint", "non traceable report", "both keys", "rto transfer", "form 29 30"]
+  },
+  {
+    "id": "MTR-008",
+    "insuranceType": "motor",
+    "policyName": "InsuraDrive Comprehensive Motor Policy",
+    "policyVersion": "v2024.1",
+    "section": "Section 6: Claims Documentation",
+    "clauseNumber": "6.1",
+    "pageNumber": 23,
+    "title": "Motor Accident Claim Document Checklist",
+    "content": "The insured must furnish: 1) Duly signed motor claim form; 2) Copy of valid Driving Licence of the person driving at the time of accident; 3) Copy of Vehicle Registration Certificate (RC); 4) Detailed repair estimate from the workshop; 5) Original repair bills and payment cash receipt for reimbursement claims; 6) Police FIR or Panchnama if third-party injury, death, or major external property damage is involved.",
+    "keywords": ["motor documents", "driving licence", "rc book", "claim form", "repair estimate", "accident photo", "fir", "panchnama"]
+  },
+  {
+    "id": "MTR-009",
+    "insuranceType": "motor",
+    "policyName": "InsuraDrive Comprehensive Motor Policy",
+    "policyVersion": "v2024.1",
+    "section": "Section 3: General Exclusions",
+    "clauseNumber": "3.1",
+    "pageNumber": 14,
+    "title": "Exclusions Under Motor Insurance",
+    "content": "The company shall not be liable to pay any compensation in respect of: 1) Any accidental loss or damage incurred outside the geographical area of India; 2) Any claim arising whilst the vehicle is being driven under the influence of intoxicating liquor or drugs; 3) Any claim when the driver was not holding an effective valid driving licence; 4) Consequential loss, depreciation, wear and tear, and mechanical/electrical breakdown; 5) Damage to tyres and tubes unless the vehicle is damaged at the same time.",
+    "keywords": ["motor exclusions", "drunk driving", "alcohol", "without licence", "expired licence", "mechanical breakdown", "wear and tear", "puncture", "consequential loss"]
+  },
+  {
+    "id": "MTR-010",
+    "insuranceType": "motor",
+    "policyName": "InsuraDrive Comprehensive Motor Policy",
+    "policyVersion": "v2024.1",
+    "section": "Section 4: Claim Notification",
+    "clauseNumber": "4.1",
+    "pageNumber": 18,
+    "title": "Accident Reporting and Spot Survey",
+    "content": "Every notice or communication to be given under this policy shall be intimated immediately within 48 hours of occurrence of the accident. The vehicle should not be moved from the accident spot until a spot surveyor conducts inspection if third-party damage or total vehicle immobilisation occurred, unless required by traffic police authorities.",
+    "keywords": ["accident reporting", "spot survey", "intimation deadline", "48 hours", "tow vehicle", "roadside assistance"]
+  }
+]

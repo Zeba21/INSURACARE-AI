@@ -1,0 +1,122 @@
+[
+  {
+    "id": "LIF-001",
+    "insuranceType": "life",
+    "policyName": "InsuraLife Secure Term & Wealth Guard",
+    "policyVersion": "v2024.1",
+    "section": "Section 1: Policy Benefits",
+    "clauseNumber": "1.1",
+    "pageNumber": 5,
+    "title": "Death Benefit Payable to Nominee",
+    "content": "Upon the untimely demise of the Life Assured during the policy term while the policy is in full force, the Company shall pay the Sum Assured on Death to the designated Nominee or Beneficiary. The Sum Assured on Death is the highest of: 10 times annualized premium, or 105% of all premiums paid to date of death, or the Absolute Sum Assured agreed at inception.",
+    "keywords": ["death benefit", "sum assured", "nominee payout", "demise", "life cover", "beneficiary", "death claim"]
+  },
+  {
+    "id": "LIF-002",
+    "insuranceType": "life",
+    "policyName": "InsuraLife Secure Term & Wealth Guard",
+    "policyVersion": "v2024.1",
+    "section": "Section 1: Policy Benefits",
+    "clauseNumber": "1.2",
+    "pageNumber": 7,
+    "title": "Maturity Benefit and Survival Payout",
+    "content": "On survival of the Life Assured up to the end of the specified policy term, provided all due premiums have been duly paid, the Guaranteed Maturity Sum Assured along with accrued vested reversionary bonuses (for participating plans) shall become payable to the policyholder in a lump sum or in guaranteed annual installments as opted.",
+    "keywords": ["maturity benefit", "survival benefit", "policy completion", "bonus", "end of term", "wealth payout", "maturity date"]
+  },
+  {
+    "id": "LIF-003",
+    "insuranceType": "life",
+    "policyName": "InsuraLife Secure Term & Wealth Guard",
+    "policyVersion": "v2024.1",
+    "section": "Section 2: Nomination and Assignment",
+    "clauseNumber": "2.1",
+    "pageNumber": 11,
+    "title": "Nomination Rules and Beneficiary Update",
+    "content": "In accordance with Section 39 of the Insurance Act 1938, the Policyholder may at any time during the policy tenure nominate one or more persons to receive the death claim proceeds. A nominee change can be registered digitally via the portal by submitting an Endorsement Request Form accompanied by the nominee's identity and relationship proof. If a minor is appointed as nominee, an Appointee aged 18 or above must be named.",
+    "keywords": ["nominee", "change nominee", "update beneficiary", "section 39", "nomination", "minor nominee", "appointee", "nominee name"]
+  },
+  {
+    "id": "LIF-004",
+    "insuranceType": "life",
+    "policyName": "InsuraLife Secure Term & Wealth Guard",
+    "policyVersion": "v2024.1",
+    "section": "Section 3: Premium Payments",
+    "clauseNumber": "3.1",
+    "pageNumber": 14,
+    "title": "Grace Period for Premium Payment",
+    "content": "A grace period of 30 days is allowed for payment of yearly, half-yearly, and quarterly premiums from the due date. For monthly premium payment mode, the grace period is 15 days. If death occurs during the grace period, the Death Benefit remains fully payable after deducting the unpaid due premium installment.",
+    "keywords": ["grace period", "late payment", "30 days grace", "premium due", "missed payment", "policy lapse"]
+  },
+  {
+    "id": "LIF-005",
+    "insuranceType": "life",
+    "policyName": "InsuraLife Secure Term & Wealth Guard",
+    "policyVersion": "v2024.1",
+    "section": "Section 4: Consumer Rights",
+    "clauseNumber": "4.1",
+    "pageNumber": 16,
+    "title": "Free-Look Period Cancellation",
+    "content": "The policyholder has a period of 15 days from the date of physical receipt of the policy document (or 30 days in case of policies obtained through distance marketing or electronic modes) to review the terms and conditions. If dissatisfied, the policyholder may return the policy stating reasons, and the company will refund the premium after deducting proportionate risk premium and medical examination expenses.",
+    "keywords": ["free look period", "cooling off", "cancel policy", "refund premium", "15 days", "30 days distance", "return policy"]
+  },
+  {
+    "id": "LIF-006",
+    "insuranceType": "life",
+    "policyName": "InsuraLife Secure Term & Wealth Guard",
+    "policyVersion": "v2024.1",
+    "section": "Section 5: Policy Discontinuance",
+    "clauseNumber": "5.1",
+    "pageNumber": 19,
+    "title": "Surrender Value and Paid-Up Status",
+    "content": "The policy acquires a Guaranteed Surrender Value (GSV) after payment of full premiums for at least two consecutive policy years. If premiums cease after two years, the policy converts to a Reduced Paid-Up policy with a proportionately reduced sum assured, remaining in force till maturity or death without further premium liability.",
+    "keywords": ["surrender value", "paid up policy", "stop paying premium", "cash value", "guaranteed surrender", "early exit"]
+  },
+  {
+    "id": "LIF-007",
+    "insuranceType": "life",
+    "policyName": "InsuraLife Secure Term & Wealth Guard",
+    "policyVersion": "v2024.1",
+    "section": "Section 6: Exclusions",
+    "clauseNumber": "6.1",
+    "pageNumber": 22,
+    "title": "Suicide Exclusion Clause",
+    "content": "In case of death due to suicide within 12 months from the date of inception of the policy or from the date of latest policy revival, the Nominee shall be entitled to receive at least 80% of the total premiums paid till date of death or the surrender value available as on date of death, whichever is higher, and the contract shall terminate.",
+    "keywords": ["suicide clause", "exclusion", "12 months", "self inflicted", "death exclusion"]
+  },
+  {
+    "id": "LIF-008",
+    "insuranceType": "life",
+    "policyName": "InsuraLife Secure Term & Wealth Guard",
+    "policyVersion": "v2024.1",
+    "section": "Section 7: Death Claim Settlement",
+    "clauseNumber": "7.1",
+    "pageNumber": 26,
+    "title": "Death Claim Documentation Checklist",
+    "content": "To process a death claim, the nominee must furnish: 1) Original Policy Bond; 2) Death Certificate issued by the municipal authority; 3) Duly filled Claimant Statement & Claim Form; 4) Medical attendant's certificate and hospital treatment records; 5) Post-mortem and Police FIR report in case of unnatural or accidental death; 6) Nominee's identity proof, PAN card, and cancelled cheque for electronic bank transfer.",
+    "keywords": ["life claim documents", "death certificate", "claimant form", "policy bond", "post mortem", "nominee kyc", "bank transfer"]
+  },
+  {
+    "id": "LIF-009",
+    "insuranceType": "life",
+    "policyName": "InsuraLife Secure Term & Wealth Guard",
+    "policyVersion": "v2024.1",
+    "section": "Section 7: Claims Procedure",
+    "clauseNumber": "7.2",
+    "pageNumber": 28,
+    "title": "Claim Settlement Timeline and Section 45 Incontestability",
+    "content": "Under IRDAI regulations and Section 45 of the Insurance Act 1938, no life insurance policy shall be called into question on grounds of misstatement or non-disclosure after the expiry of three continuous years from the date of issuance or revival. Admissible death claims with all complete documentation are settled within 30 calendar days.",
+    "keywords": ["section 45", "incontestability", "3 years", "claim turnaround", "30 days timeline", "investigation"]
+  },
+  {
+    "id": "LIF-010",
+    "insuranceType": "life",
+    "policyName": "InsuraLife Secure Term & Wealth Guard",
+    "policyVersion": "v2024.1",
+    "section": "Section 8: Policy Revival",
+    "clauseNumber": "8.1",
+    "pageNumber": 30,
+    "title": "Revival of Lapsed Life Policy",
+    "content": "A lapsed policy may be revived within a revival period of 5 consecutive years from the date of the first unpaid premium. The policyholder must pay all arrears of premium along with compounding interest and submit satisfactory evidence of continued good health through a Declaration of Good Health or prescribed medical tests.",
+    "keywords": ["revival", "lapsed policy", "reinstate", "good health declaration", "unpaid premium interest", "5 years revival"]
+  }
+]

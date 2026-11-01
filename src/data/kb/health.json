@@ -1,0 +1,232 @@
+[
+  {
+    "id": "HLT-001",
+    "insuranceType": "health",
+    "policyName": "InsuraHealth Prime Shield",
+    "policyVersion": "v2024.2",
+    "section": "Section 2: In-Patient Hospitalisation",
+    "clauseNumber": "2.1",
+    "pageNumber": 14,
+    "title": "In-Patient Hospitalisation Expenses",
+    "content": "The company shall indemnify medically necessary medical expenses incurred by the Insured Person for hospitalisation exceeding 24 consecutive hours due to illness or accidental injury sustained during the policy period. Covered expenses include room boarding and nursing expenses as per the room rent entitlement, intensive care unit (ICU) charges, medical practitioner and specialist fees, anaesthesia, blood, oxygen, operation theatre charges, surgical appliances, medicines, drugs, and diagnostic tests directly related to the treatment.",
+    "keywords": ["hospitalisation", "inpatient", "room rent", "icu", "doctor fees", "surgery", "medicines", "admit", "admission", "treatment", "nursing", "bed charges"],
+    "language": "en",
+    "translations": {
+      "hi": {
+        "title": "अस्पताल में भर्ती होने के खर्चे (इन-पेशेंट)",
+        "content": "कंपनी पॉलिसी अवधि के दौरान बीमारी या दुर्घटना के कारण 24 लगातार घंटों से अधिक के अस्पताल में भर्ती होने पर आवश्यक चिकित्सा व्यय का भुगतान करेगी। इसमें कमरे का किराया, आईसीयू शुल्क, डॉक्टर और सर्जन की फीस, दवाएं और जांच शामिल हैं।"
+      },
+      "kn": {
+        "title": "ಒಳರೋಗಿ ಆಸ್ಪತ್ರೆ ದಾಖಲಾತಿ ವೆಚ್ಚಗಳು (Beta)",
+        "content": "ಪಾಲಿಸಿ ಅವಧಿಯಲ್ಲಿ ಕಾಯಿಲೆ ಅಥವಾ ಅಪಘಾತದ ಗಾಯದ ಕಾರಣ 24 ಕ್ಕೂ ಹೆಚ್ಚು ನಿರಂತರ ಗಂಟೆಗಳ ಆಸ್ಪತ್ರೆ ದಾಖಲಾತಿಗೆ ಅಗತ್ಯ ವೈದ್ಯಕೀಯ ವೆಚ್ಚಗಳನ್ನು ಕಂಪನಿಯು ಭರಿಸುತ್ತದೆ."
+      }
+    }
+  },
+  {
+    "id": "HLT-002",
+    "insuranceType": "health",
+    "policyName": "InsuraHealth Prime Shield",
+    "policyVersion": "v2024.2",
+    "section": "Section 2: Hospitalisation Benefits",
+    "clauseNumber": "2.3",
+    "pageNumber": 16,
+    "title": "Pre and Post-Hospitalisation Expenses",
+    "content": "Medical expenses incurred immediately before the Insured Person was hospitalised for a continuous period of 60 days, and medical expenses incurred immediately after discharge for a continuous period of 90 days, shall be payable provided that such expenses are incurred for the same illness or injury for which the hospitalisation claim was admissible.",
+    "keywords": ["pre hospitalisation", "post hospitalisation", "discharge expenses", "pharmacy bills after discharge", "follow up tests", "60 days", "90 days"],
+    "language": "en",
+    "translations": {
+      "hi": {
+        "title": "अस्पताल में भर्ती होने से पूर्व एवं बाद के खर्चे",
+        "content": "अस्पताल में भर्ती होने से 60 दिन पूर्व और डिस्चार्ज होने के 90 दिन बाद तक किए गए चिकित्सा खर्च कवर किए जाते हैं, बशर्ते वे उसी बीमारी या चोट से संबंधित हों जिसके लिए अस्पताल का दावा स्वीकृत हुआ था।"
+      },
+      "kn": {
+        "title": "ಆಸ್ಪತ್ರೆಗೆ ದಾಖಲಾಗುವ ಮೊದಲು ಮತ್ತು ನಂತರದ ವೆಚ್ಚಗಳು (Beta)",
+        "content": "ದಾಖಲಾಗುವ 60 ದಿನಗಳ ಮುಂಚಿತ ಮತ್ತು ಡಿಸ್ಚಾರ್ಜ್ ಆದ 90 ದಿನಗಳ ನಂತರದ ಸಂಬಂಧಿತ ವೈದ್ಯಕೀಯ ವೆಚ್ಚಗಳನ್ನು ಪಾಲಿಸಿ ಅಡಿಯಲ್ಲಿ ಕ್ಲೈಮ್ ಮಾಡಬಹುದು."
+      }
+    }
+  },
+  {
+    "id": "HLT-003",
+    "insuranceType": "health",
+    "policyName": "InsuraHealth Prime Shield",
+    "policyVersion": "v2024.2",
+    "section": "Section 4: Waiting Periods",
+    "clauseNumber": "4.1",
+    "pageNumber": 22,
+    "title": "Initial 30-Day Waiting Period",
+    "content": "A waiting period of 30 days from the initial policy inception date shall apply to all illnesses, during which no hospitalisation claim shall be admissible, with the sole exception of hospitalisation resulting directly from sudden accidental injuries.",
+    "keywords": ["waiting period", "30 days", "initial period", "cooling period", "accident exception"],
+    "language": "en",
+    "translations": {
+      "hi": {
+        "title": "प्रारंभिक 30 दिन की प्रतीक्षा अवधि",
+        "content": "पॉलिसी शुरू होने की तारीख से पहले 30 दिनों तक किसी भी बीमारी के लिए दावा स्वीकार नहीं किया जाएगा। केवल अचानक हुई दुर्घटना के कारण अस्पताल में भर्ती होना इस प्रतीक्षा अवधि से मुक्त है।"
+      },
+      "kn": {
+        "title": "ಆರಂಭಿಕ 30 ದಿನಗಳ ಕಾಯುವ ಅವಧಿ (Beta)",
+        "content": "ಪಾಲಿಸಿ ಪ್ರಾರಂಭವಾದ ಮೊದಲ 30 ದಿನಗಳಲ್ಲಿ ಯಾವುದೇ ಕಾಯಿಲೆಗೆ ಕ್ಲೈಮ್ ಮಾನ್ಯವಾಗಿರುವುದಿಲ್ಲ, ಅಪಘಾತದ ತುರ್ತು ಪರಿಸ್ಥಿತಿಗಳನ್ನು ಹೊರತುಪಡಿಸಿ."
+      }
+    }
+  },
+  {
+    "id": "HLT-004",
+    "insuranceType": "health",
+    "policyName": "InsuraHealth Prime Shield",
+    "policyVersion": "v2024.2",
+    "section": "Section 4: Waiting Periods",
+    "clauseNumber": "4.2",
+    "pageNumber": 23,
+    "title": "Pre-Existing Diseases (PED) Waiting Period",
+    "content": "Any condition, ailment, injury or disease diagnosed by a physician within 36 months prior to the effective date of the first policy issued by the company, or for which medical advice or treatment was recommended by or received from a physician within 36 months prior to inception, shall be subject to a waiting period of 24 consecutive months of continuous coverage.",
+    "keywords": ["pre-existing", "ped", "chronic disease", "diabetes", "hypertension", "thyroid", "24 months waiting", "previous illness"],
+    "language": "en",
+    "translations": {
+      "hi": {
+        "title": "पहले से मौजूद बीमारियां (PED) प्रतीक्षा अवधि",
+        "content": "पॉलिसी लेने से पहले की किसी भी बीमारी पर 24 महीने का प्रतीक्षा समय लागू होता है। 24 महीने के निरंतर नवीनीकरण के बाद पूर्व-मौजूदा बीमारियों का खर्च देय होगा।"
+      },
+      "kn": {
+        "title": "ಪೂರ್ವ ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ ಕಾಯಿಲೆಗಳ ಕಾಯುವ ಅವಧಿ (Beta)",
+        "content": "ಮೊದಲೇ ಇರುವ ರೋಗಗಳಿಗೆ 24 ತಿಂಗಳ ನಿರಂತರ ಕವರೇಜ್ ನಂತರವೇ ಪರಿಹಾರ ಸಿಗುತ್ತದೆ."
+      }
+    }
+  },
+  {
+    "id": "HLT-005",
+    "insuranceType": "health",
+    "policyName": "InsuraHealth Prime Shield",
+    "policyVersion": "v2024.2",
+    "section": "Section 3: Hospital Accommodation",
+    "clauseNumber": "3.1",
+    "pageNumber": 18,
+    "title": "Room Rent and ICU Limits",
+    "content": "Room rent is covered up to a single private air-conditioned room, or up to 1% of the Base Sum Insured per day, whichever is lower. Intensive Care Unit (ICU) charges are covered up to 2% of the Base Sum Insured per day. Proportionate deductions will apply to associated medical charges if the Insured occupies a room category higher than their entitlement.",
+    "keywords": ["room rent", "icu charges", "single private room", "proportionate deduction", "bed limit", "room category", "deluxe room"],
+    "language": "en",
+    "translations": {
+      "hi": {
+        "title": "कमरे का किराया एवं आईसीयू सीमा",
+        "content": "कमरे का किराया सिंगल प्राइवेट एसी कमरे तक या प्रति दिन बीमा राशि के 1% तक (जो भी कम हो) सीमित है। आईसीयू शुल्क बीमा राशि का 2% प्रतिदिन तक देय है।"
+      },
+      "kn": {
+        "title": "ರೂಮ್ ಬಾಡಿಗೆ ಮತ್ತು ಐಸಿಯು ಮಿತಿಗಳು (Beta)",
+        "content": "ಸಿಂಗಲ್ ಪ್ರೈವೇಟ್ ಎಸಿ ಕೊಠಡಿ ಅಥವಾ ವಿಮಾ ಮೊತ್ತದ 1% ರವರೆಗೆ ರೂಮ್ ಬಾಡಿಗೆ ಕವರ್ ಆಗುತ್ತದೆ. ಐಸಿಯು ಶುಲ್ಕವು 2% ವರೆಗೆ ಇರುತ್ತದೆ."
+      }
+    }
+  },
+  {
+    "id": "HLT-006",
+    "insuranceType": "health",
+    "policyName": "InsuraHealth Prime Shield",
+    "policyVersion": "v2024.2",
+    "section": "Section 5: Cashless Facility",
+    "clauseNumber": "5.2",
+    "pageNumber": 28,
+    "title": "Cashless Hospitalisation Process",
+    "content": "Cashless facility is available exclusively across our network hospital partners. For planned hospitalisation, pre-authorisation must be submitted at least 48 hours prior to admission. For emergency admissions, pre-authorisation request must be submitted within 24 hours of hospitalisation. If pre-authorisation is denied, the Insured may still claim reimbursement post-discharge.",
+    "keywords": ["cashless", "network hospital", "pre-authorisation", "planned admission", "emergency admission", "tpa desk", "cashless card"],
+    "language": "en",
+    "translations": {
+      "hi": {
+        "title": "कैशलेस अस्पताल भर्ती प्रक्रिया",
+        "content": "कैशलेस सुविधा नेटवर्क अस्पतालों में उपलब्ध है। नियोजित भर्ती के लिए 48 घंटे पहले और आपातकालीन भर्ती के लिए 24 घंटे के भीतर पूर्व-स्वीकृति फॉर्म अस्पताल के टीपीए डेस्क से जमा करना होगा।"
+      },
+      "kn": {
+        "title": "ಕ್ಯಾಶ್‌ಲೆಸ್ ಆಸ್ಪತ್ರೆ ಪ್ರಕ್ರಿಯೆ (Beta)",
+        "content": "ನೆಟ್‌ವರ್ಕ್ ಆಸ್ಪತ್ರೆಗಳಲ್ಲಿ ನಗದುರಹಿತ ಸೌಲಭ್ಯ ಲಭ್ಯವಿದೆ. ಯೋಜಿತ ದಾಖಲಾತಿಗೆ 48 ಗಂಟೆಗಳ ಮೊದಲು ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಕು."
+      }
+    }
+  },
+  {
+    "id": "HLT-007",
+    "insuranceType": "health",
+    "policyName": "InsuraHealth Prime Shield",
+    "policyVersion": "v2024.2",
+    "section": "Section 6: Co-Payment Clause",
+    "clauseNumber": "6.1",
+    "pageNumber": 31,
+    "title": "Co-Payment Terms",
+    "content": "A voluntary or mandatory co-payment of 10% applies to all admissible claims if the Insured Person is aged 60 years or above at inception or renewal. For persons under 60 years, zero co-payment applies across all network hospitals for standard treatments.",
+    "keywords": ["co-pay", "copayment", "senior citizen", "percentage share", "out of pocket", "deductible"],
+    "language": "en",
+    "translations": {
+      "hi": {
+        "title": "सह-भुगतान (को-पेमेंट) शर्तें",
+        "content": "60 वर्ष या उससे अधिक आयु के बीमित व्यक्तियों के दावों पर 10% सह-भुगतान लागू होता है। 60 वर्ष से कम आयु के सदस्यों के लिए नेटवर्क अस्पतालों में कोई सह-भुगतान (0% को-पे) नहीं है।"
+      },
+      "kn": {
+        "title": "ಸಹ-ಪಾವತಿ ನಿಯಮಗಳು (Beta)",
+        "content": "60 ವರ್ಷ ಮೇಲ್ಪಟ್ಟವರಿಗೆ 10% ಸಹ-ಪಾವತಿ ಅನ್ವಯಿಸುತ್ತದೆ. 60 ವರ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ ವಯಸ್ಸಿನವರಿಗೆ 0% ಕೊ-ಪೇ."
+      }
+    }
+  },
+  {
+    "id": "HLT-008",
+    "insuranceType": "health",
+    "policyName": "InsuraHealth Prime Shield",
+    "policyVersion": "v2024.2",
+    "section": "Section 7: Permanent Exclusions",
+    "clauseNumber": "7.1",
+    "pageNumber": 35,
+    "title": "General Policy Exclusions",
+    "content": "The policy does not cover expenses incurred for: cosmetic or plastic surgery (unless reconstructive post-accident), routine health checkups, non-allopathic alternative therapies without 24hr AYUSH hospitalisation, treatment for alcoholism or drug addiction, rest cures, obesity treatments (BMI < 35), and participation in hazardous sports.",
+    "keywords": ["exclusions", "not covered", "cosmetic surgery", "plastic surgery", "alcohol", "drugs", "dental", "routine checkup", "obesity", "hazardous"],
+    "language": "en",
+    "translations": {
+      "hi": {
+        "title": "स्थायी अपवाद (जो कवर नहीं हैं)",
+        "content": "कॉस्मेटिक या प्लास्टिक सर्जरी (दुर्घटना को छोड़कर), नियमित स्वास्थ्य जांच, शराब या नशा मुक्ति, और खतरनाक खेलों से लगी चोटें इस पॉलिसी में कवर नहीं होती हैं।"
+      },
+      "kn": {
+        "title": "ಶಾಶ್ವತ ವಿನಾಯಿತಿಗಳು (Beta)",
+        "content": "ಕಾಸ್ಮೆಟಿಕ್ ಸರ್ಜರಿ, ಆಲ್ಕೋಹಾಲ್ ವ್ಯಸನ ಚಿಕಿತ್ಸೆ ಮತ್ತು ಸಾಮಾನ್ಯ ಹೆಲ್ತ್ ಚೆಕಪ್‌ಗಳು ಈ ಪಾಲಿಸಿಯಡಿ ಕವರ್ ಆಗುವುದಿಲ್ಲ."
+      }
+    }
+  },
+  {
+    "id": "HLT-009",
+    "insuranceType": "health",
+    "policyName": "InsuraHealth Prime Shield",
+    "policyVersion": "v2024.2",
+    "section": "Section 8: Claim Documentation",
+    "clauseNumber": "8.2",
+    "pageNumber": 40,
+    "title": "Reimbursement Claim Required Documents",
+    "content": "For reimbursement claims, the customer must submit within 30 days of discharge: 1) Duly completed and signed claim form; 2) Original discharge summary with detailed diagnosis; 3) Itemized hospital final bill and payment receipts; 4) Pharmacy bills with doctor's prescriptions; 5) Investigation and diagnostic lab reports; 6) KYC documents and cancelled cheque with printed name.",
+    "keywords": ["claim documents", "reimbursement papers", "bills", "discharge summary", "prescriptions", "lab reports", "cheque", "claim form", "document checklist"],
+    "language": "en",
+    "translations": {
+      "hi": {
+        "title": "दावा प्रतिपूर्ति के लिए आवश्यक दस्तावेज",
+        "content": "डिस्चार्ज के 30 दिनों के भीतर जमा करने वाले कागजात: 1) भरा हुआ दावा फॉर्म; 2) मूल डिस्चार्ज सारांश; 3) अस्पताल का विस्तृत बिल और रसीद; 4) डॉक्टर के पर्चे और दवा बिल; 5) लैब और टेस्ट रिपोर्ट; 6) केवाईसी और नाम छपा हुआ रद्द चेक।"
+      },
+      "kn": {
+        "title": "ಕ್ಲೈಮ್ ದಾಖಲೆಗಳ ಪಟ್ಟಿ (Beta)",
+        "content": "ಡಿಸ್ಚಾರ್ಜ್ ಆದ 30 ದಿನಗಳೊಳಗೆ ಕ್ಲೈಮ್ ಫಾರ್ಮ್, ಆಸ್ಪತ್ರೆಯ ಅಂತಿಮ ಬಿಲ್, ರಶೀದಿಗಳು, ಡಿಸ್ಚಾರ್ಜ್ ಸಮ್ಮರಿ ಮತ್ತು ರದ್ದುಗೊಳಿಸಿದ ಚೆಕ್ ಸಲ್ಲಿಸಬೇಕು."
+      }
+    }
+  },
+  {
+    "id": "HLT-010",
+    "insuranceType": "health",
+    "policyName": "InsuraHealth Prime Shield",
+    "policyVersion": "v2024.2",
+    "section": "Section 8: Claims Procedure",
+    "clauseNumber": "8.1",
+    "pageNumber": 39,
+    "title": "Claim Notification and Intimation Deadlines",
+    "content": "Notice of claim must be served to the insurer or TPA in writing or via the customer mobile app. In case of planned hospital admission, intimation must be given at least 48 hours prior to admission. In case of emergency admission, intimation must be provided within 24 hours of hospitalisation. Failure to notify within the stipulated timeline may result in claim repudiation unless justified by unavoidable emergency circumstances.",
+    "keywords": ["claim notification", "intimation deadline", "intimate claim", "start claim", "how to claim", "emergency notification", "timeline"],
+    "language": "en",
+    "translations": {
+      "hi": {
+        "title": "दावा सूचना एवं समय सीमा",
+        "content": "योजनाबद्ध भर्ती के लिए अस्पताल में दाखिल होने से 48 घंटे पहले और आपातकालीन स्थिति में भर्ती होने के 24 घंटे के भीतर बीमाकर्ता को दावा सूचना (इंटीमेशन) देना अनिवार्य है।"
+      },
+      "kn": {
+        "title": "ಕ್ಲೈಮ್ ಸೂಚನೆ ಮತ್ತು ಗಡುವಿನ ನಿಯಮಗಳು (Beta)",
+        "content": "ಯೋಜಿತ ದಾಖಲಾತಿಗೆ 48 ಗಂಟೆಗಳ ಮೊದಲು ಮತ್ತು ತುರ್ತು ದಾಖಲಾತಿಗೆ 24 ಗಂಟೆಗಳ ಒಳಗೆ ಕ್ಲೈಮ್ ಸೂಚನೆಯನ್ನು ನೀಡಬೇಕು."
+      }
+    }
+  }
+]
